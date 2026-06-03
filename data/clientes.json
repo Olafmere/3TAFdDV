@@ -1,0 +1,9 @@
+[
+    {
+        "id_cliente": "12345",
+        "nombre": "Juan",
+        "correo": "correo@gmail.com",
+        "telefono": "1234567890",
+        "direccion": "La Condesa"
+    }
+]
